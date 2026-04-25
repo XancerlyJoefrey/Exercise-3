@@ -1,7 +1,7 @@
 try:
     print("Please Input: ")
     username = input("Username: ")
-    age = int(input("Age: "))   # convert to integer
+    age = int(input("Age: "))
 
     if age <= 0:
         raise ValueError("Are you a newborn baby? Your age must be more than zero or a positive number.")
